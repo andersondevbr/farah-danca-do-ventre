@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farah Dança do Ventre | Aulas em Teresina-PI – Matrículas 2027</title>
+<meta name="description" content="Aulas de Dança do Ventre em Teresina-PI com Laywilsa Farah. Turmas Iniciante, Básico, Intermediário e aulas Personal. 25 anos de história. Matrículas 2027 a partir de 21/12.">
+<meta property="og:title" content="Farah Dança do Ventre – Teresina-PI">
+<meta property="og:description" content="Não é sobre dançar, é sobre se amar! Matrículas 2027 a partir de 21/12.">
+<meta property="og:image" content="img/farah-veu.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vinho:#7a1023;
+  --vinho-esc:#4a0914;
+  --vinho-noite:#2a0710;
+  --vermelho:#b3162e;
+  --ouro:#c9a14a;
+  --ouro-claro:#e8cf8f;
+  --lilas:#8e3fa8;
+  --creme:#efe4d6;
+  --creme-2:#e7d9c6;
+  --texto:#3a1f24;
+  --cinza:#75585c;
+  --zap:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Nunito',sans-serif;color:var(--texto);line-height:1.6;overflow-x:hidden;
+  background-color:var(--creme);
+  background-image:
+    radial-gradient(circle at 8% 10%,rgba(201,161,74,.20),transparent 38%),
+    radial-gradient(circle at 92% 40%,rgba(142,63,168,.10),transparent 36%),
+    radial-gradient(circle at 10% 80%,rgba(122,16,35,.08),transparent 40%),
+    radial-gradient(rgba(122,16,35,.07) 1px,transparent 1px);
+  background-size:100% 100%,100% 100%,100% 100%,20px 20px;
+  background-attachment:fixed;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:0 auto}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.serif{font-family:'Cormorant Garamond',serif}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;border-radius:40px;padding:14px 26px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0;font-family:inherit;font-size:16px}
+.btn:hover{transform:translateY(-2px)}
+.btn-zap{background:var(--zap);color:#fff;box-shadow:0 8px 20px rgba(37,211,102,.35)}
+.btn-vinho{background:linear-gradient(135deg,var(--vermelho),var(--vinho));color:#fff;box-shadow:0 8px 22px rgba(122,16,35,.35)}
+.btn-ouro{background:linear-gradient(135deg,var(--ouro-claro),var(--ouro));color:var(--vinho-esc);box-shadow:0 8px 22px rgba(201,161,74,.35)}
+.btn-borda{border:1.5px solid var(--vinho);color:var(--vinho);background:rgba(255,255,255,.35)}
+svg.ic{width:20px;height:20px;flex:none}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:50;background:rgba(239,228,214,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(122,16,35,.12)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.marca{display:flex;align-items:center;gap:8px;line-height:1}
+.marca .script{font-size:38px;color:var(--vinho)}
+.marca small{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:var(--cinza);margin-top:14px}
+.borb{width:28px;height:28px;color:var(--vermelho)}
+.topo nav{display:flex;gap:24px;font-weight:700;font-size:15px}
+.topo nav a:hover{color:var(--vermelho)}
+.topo .btn{padding:10px 18px;font-size:14px}
+
+/* perfil */
+.perfil{padding:44px 0 20px}
+.perfil-cab{display:grid;grid-template-columns:auto 1fr;column-gap:40px;row-gap:4px;align-items:center}
+.avatar{width:168px;height:168px;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75);grid-row:1/3}
+.avatar-in{width:100%;height:100%;border-radius:50%;border:5px solid var(--creme);background:radial-gradient(circle at 40% 35%,#fff,#f5e6e0 70%,#ead0c8);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.avatar-in .script{font-size:52px;color:var(--vermelho);line-height:.9}
+.avatar-in small{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--vinho);font-size:14px}
+.avatar-in .borb{position:absolute;top:22px;left:22px;width:26px;height:26px}
+.user{font-size:22px;font-weight:800;display:flex;align-items:center;gap:8px}
+.nome-perfil{font-weight:800;color:var(--vinho);margin:2px 0 12px}
+.stats{display:flex;gap:30px;flex-wrap:wrap}
+.stats div{font-size:15px;color:var(--cinza)}
+.stats b{display:block;color:var(--texto);font-size:19px;font-weight:800;line-height:1.1}
+.bio{font-size:16px;align-self:start}
+.bio .cat{font-size:13px;color:var(--cinza);font-weight:700}
+.bio p{margin:1px 0;font-weight:600}
+.bio .frase{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;font-weight:700;color:var(--vinho)}
+.bio .end{color:var(--cinza);font-size:14px;margin-top:6px}
+.perfil-acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+/* hero */
+.hero{margin-top:34px;border-radius:30px;overflow:hidden;position:relative;background:linear-gradient(135deg,var(--vinho-noite),var(--vinho) 55%,#5c1240);color:#fff;display:grid;grid-template-columns:1.15fr .85fr;min-height:520px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(201,161,74,.25),transparent 45%),radial-gradient(circle at 70% 90%,rgba(142,63,168,.35),transparent 50%)}
+.hero-txt{position:relative;z-index:1;padding:54px 46px;display:flex;flex-direction:column;justify-content:center}
+.selo-ano{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;border:1px solid rgba(232,207,143,.55);color:var(--ouro-claro);border-radius:30px;padding:6px 16px;font-weight:800;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(40px,5.4vw,66px);line-height:1.02;margin:20px 0 6px}
+.hero h1 em{font-family:'Great Vibes',cursive;font-style:normal;font-weight:400;color:var(--ouro-claro);font-size:1.25em;display:block;line-height:.95}
+.hero p.sub{font-size:18px;color:#f3dfe3;max-width:500px;margin:14px 0 26px}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
+.hero .acoes .btn-borda{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.hero-foto{position:relative;z-index:1;min-height:420px}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 22%);mask-image:linear-gradient(to right,transparent 0,#000 22%)}
+.contagem{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.contagem .rot{font-weight:700;color:#f3dfe3;font-size:15px;margin-right:4px}
+.contagem .cx{background:rgba(255,255,255,.08);border:1px solid rgba(232,207,143,.35);border-radius:14px;min-width:64px;padding:6px 10px;text-align:center}
+.contagem .cx b{font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.05;display:block;color:var(--ouro-claro)}
+.contagem .cx span{font-size:10px;letter-spacing:1px;text-transform:uppercase;opacity:.85}
+
+/* destaques */
+.destaques{padding:30px 0 6px}
+.destaques .wrap{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.dest{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:800;max-width:90px;text-align:center}
+.dest .bola{width:84px;height:84px;border-radius:50%;padding:3px;border:2px solid rgba(122,16,35,.25);transition:transform .2s,border-color .2s}
+.dest .bola div{width:100%;height:100%;border-radius:50%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.dest:hover .bola{transform:scale(1.06);border-color:var(--ouro)}
+.b-hafla{background:radial-gradient(circle,#3b3b46,#0f0f14);color:#eee;font-family:'Cormorant Garamond',serif;font-weight:700;letter-spacing:1px;font-size:17px}
+.b-hora{background:linear-gradient(135deg,var(--ouro-claro),var(--ouro));color:var(--vinho-esc)}
+.b-turma{background:linear-gradient(135deg,var(--vermelho),var(--vinho));color:#fff}
+.b-local{background:linear-gradient(135deg,#a052bb,#5d2172);color:#fff}
+.dest .bola svg{width:32px;height:32px}
+.abas{border-top:1px solid rgba(122,16,35,.15);margin-top:24px;display:flex;justify-content:center;gap:46px}
+.abas a{font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--cinza);padding:14px 0;border-top:2px solid transparent;margin-top:-1px;display:flex;gap:6px;align-items:center}
+.abas a.on{color:var(--texto);border-top-color:var(--texto)}
+.abas svg{width:14px;height:14px}
+
+/* seções */
+section{padding:84px 0;scroll-margin-top:66px}
+.tit{text-align:center;margin-bottom:46px}
+.tit .script{font-size:40px;color:var(--vermelho);line-height:1}
+.tit h2{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(34px,4.6vw,52px);color:var(--vinho-esc);line-height:1.08;margin-top:4px}
+.tit p{color:var(--cinza);max-width:640px;margin:14px auto 0;font-size:17px}
+.divisor{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--ouro);margin-top:12px}
+.divisor:before,.divisor:after{content:"";width:60px;height:1px;background:currentColor}
+.divisor svg{width:20px;height:20px}
+
+/* sobre */
+.sobre{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}
+.sobre-foto{position:relative}
+.sobre-foto img{border-radius:200px 200px 24px 24px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 24px 50px rgba(74,9,20,.25)}
+.sobre-foto:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid var(--ouro);border-radius:200px 200px 24px 24px;z-index:-1}
+.selo-25{position:absolute;right:-18px;bottom:40px;width:128px;height:128px;border-radius:50%;background:linear-gradient(135deg,var(--vermelho),var(--vinho-esc));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 14px 30px rgba(74,9,20,.35);border:3px solid var(--ouro-claro)}
+.selo-25 b{font-family:'Cormorant Garamond',serif;font-size:50px;line-height:.9}
+.selo-25 span{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.sobre-txt .script{font-size:42px;color:var(--vermelho);line-height:1}
+.sobre-txt h2{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,4.4vw,48px);color:var(--vinho-esc);line-height:1.08;margin:4px 0 18px}
+.sobre-txt p{color:var(--cinza);font-size:17px;margin-bottom:14px}
+.sobre-txt blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--vinho);border-left:3px solid var(--ouro);padding:4px 0 4px 18px;margin:22px 0}
+.marcos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.marcos div{background:rgba(255,255,255,.45);border:1px solid rgba(122,16,35,.12);border-radius:16px;padding:14px;text-align:center}
+.marcos b{display:block;font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--vermelho);line-height:1.1}
+.marcos span{font-size:13px;font-weight:700;color:var(--cinza)}
+
+/* turmas */
+.turmas-bg{background:rgba(231,217,198,.55)}
+.turmas{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.turma{background:rgba(255,250,245,.75);border:1px solid rgba(122,16,35,.12);border-radius:22px;padding:28px 24px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.turma:before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--ouro),var(--vermelho))}
+.turma .nivel{font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--ouro)}
+.turma h3{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--vinho-esc);line-height:1.05;margin:6px 0 10px}
+.turma p{color:var(--cinza);font-size:15px;flex:1}
+.turma .dias{margin:16px 0;display:grid;gap:6px}
+.turma .dias div{display:flex;justify-content:space-between;font-size:14px;font-weight:700;border-bottom:1px dashed rgba(122,16,35,.2);padding-bottom:5px}
+.turma .dias span{color:var(--vermelho)}
+.turma .btn{padding:11px 16px;font-size:14px}
+.turma.personal{background:linear-gradient(160deg,var(--vinho),var(--vinho-noite));color:#fff;border:0}
+.turma.personal h3{color:#fff}
+.turma.personal p{color:#ecd3d8}
+.turma.personal .nivel{color:var(--ouro-claro)}
+
+/* grade */
+.grade{max-width:860px;margin:40px auto 0;background:linear-gradient(135deg,#d9b25e,#b98a33);border-radius:26px;padding:10px;box-shadow:0 20px 40px rgba(122,16,35,.18)}
+.grade-in{background:linear-gradient(135deg,#f3dfa8,#e2bf6d);border-radius:20px;padding:30px 26px}
+.grade h3{text-align:center;font-family:'Cormorant Garamond',serif;font-size:40px;color:#fff;background:var(--vinho);border-radius:10px;padding:6px 10px;line-height:1.2}
+.grade h3 small{font-size:20px;margin-left:8px;color:var(--ouro-claro)}
+.linha{display:grid;grid-template-columns:150px 1fr;margin-top:12px;border-radius:10px;overflow:hidden}
+.linha .niv{background:linear-gradient(90deg,#f6e3b4,#e9c97c);color:var(--vinho);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:1px;text-transform:uppercase;clip-path:polygon(0 0,88% 0,100% 50%,88% 100%,0 100%)}
+.linha .hor{background:linear-gradient(90deg,var(--vermelho),var(--vinho));color:#fff;display:flex;justify-content:space-around;flex-wrap:wrap;gap:8px;padding:10px 12px;text-align:center}
+.linha .hor b{display:block;font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.1}
+.linha .hor span{font-size:14px;opacity:.95}
+.grade .obs{text-align:center;margin-top:14px;font-size:14px;font-weight:700;color:var(--vinho-esc)}
+
+/* benefícios */
+.benef{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ben{text-align:center;padding:26px 18px;border-radius:20px;background:rgba(255,250,245,.6);border:1px solid rgba(122,16,35,.1)}
+.ben .ic-b{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;background:linear-gradient(135deg,var(--ouro-claro),var(--ouro));color:var(--vinho-esc);display:flex;align-items:center;justify-content:center}
+.ben .ic-b svg{width:30px;height:30px}
+.ben h3{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--vinho-esc);line-height:1.1;margin-bottom:6px}
+.ben p{color:var(--cinza);font-size:15px}
+
+/* eventos */
+.eventos-bg{background:linear-gradient(160deg,var(--vinho-noite),#3d0a1a 60%,#3b0f3f);color:#fff;position:relative;overflow:hidden}
+.eventos-bg .tit h2{color:#fff}
+.eventos-bg .tit .script{color:var(--ouro-claro)}
+.eventos-bg .tit p{color:#e0c4ca}
+.eventos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.evento{border:1px solid rgba(232,207,143,.3);border-radius:22px;padding:28px;background:rgba(255,255,255,.04);display:flex;flex-direction:column}
+.evento .data{font-family:'Cormorant Garamond',serif;color:var(--ouro-claro);font-size:20px;font-weight:700}
+.evento h3{font-family:'Cormorant Garamond',serif;font-size:32px;line-height:1.05;margin:8px 0 10px}
+.evento h3 .script{font-size:1.15em;color:var(--ouro-claro)}
+.evento p{color:#e0c4ca;font-size:15px;flex:1}
+.evento .tag{align-self:flex-start;margin-top:16px;background:rgba(232,207,143,.15);color:var(--ouro-claro);font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase;border-radius:20px;padding:5px 12px}
+.evento.dest-ev{background:linear-gradient(160deg,rgba(201,161,74,.22),rgba(201,161,74,.05));border-color:var(--ouro)}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.galeria figure{border-radius:22px;overflow:hidden;position:relative;box-shadow:0 14px 30px rgba(74,9,20,.15)}
+.galeria figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.galeria figure:hover img{transform:scale(1.05)}
+.galeria figure:nth-child(1){grid-column:1;grid-row:1/3}
+.galeria figure:nth-child(2){grid-column:2;grid-row:1}
+.galeria figure:nth-child(4){grid-column:2;grid-row:2}
+.galeria figure:nth-child(1) img{object-position:center 20%}
+.galeria figure:nth-child(2) img{object-position:center 25%}
+.galeria figure:nth-child(3){grid-column:3;grid-row:1/3}
+.galeria figure:nth-child(3) img{object-position:center 15%}
+.galeria figure:nth-child(4) img{object-position:center 12%}
+.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(42,7,16,.8));color:#fff;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px}
+.insta-cta{text-align:center;margin-top:28px}
+
+/* matrícula */
+.mat{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.mat h2{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,5vw,58px);color:var(--vinho-esc);line-height:1.02}
+.mat h2 .script{color:var(--vermelho);font-size:1.15em;display:block}
+.mat p{color:var(--cinza);font-size:17px;margin:16px 0}
+.mat ul{list-style:none;display:grid;gap:8px;font-weight:700}
+.mat li{display:flex;gap:10px;align-items:center}
+.mat li svg{width:20px;height:20px;color:var(--vermelho);flex:none}
+.form-box{background:rgba(255,250,245,.85);border-radius:26px;padding:30px;box-shadow:0 20px 44px rgba(74,9,20,.15);border:1px solid rgba(201,161,74,.4)}
+.form-box h3{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--vinho-esc);line-height:1.1}
+.form-box small{display:block;color:var(--cinza);margin:4px 0 14px;font-weight:600}
+.form-box label{display:block;font-weight:800;font-size:14px;margin:12px 0 5px}
+.form-box input,.form-box select{width:100%;padding:13px 15px;border-radius:12px;border:1.5px solid rgba(122,16,35,.18);font-family:inherit;font-size:15px;background:#fffaf5;color:var(--texto)}
+.form-box input:focus,.form-box select:focus{outline:none;border-color:var(--vermelho)}
+.form-box .btn{width:100%;margin-top:20px}
+
+/* local */
+.local{display:grid;grid-template-columns:1fr 1.3fr;gap:22px}
+.local-info{background:linear-gradient(160deg,var(--vinho),var(--vinho-noite));color:#fff;border-radius:26px;padding:34px;display:flex;flex-direction:column;gap:18px}
+.local-info h3{font-family:'Cormorant Garamond',serif;font-size:34px;line-height:1.05}
+.li{display:flex;gap:14px}
+.li .ic-b{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--ouro-claro),var(--ouro));color:var(--vinho-esc);display:flex;align-items:center;justify-content:center;flex:none}
+.li .ic-b svg{width:20px;height:20px}
+.li b{display:block}
+.li span{color:#e6cdd2;font-size:15px}
+.mapa{border-radius:26px;overflow:hidden;min-height:360px;box-shadow:0 14px 30px rgba(74,9,20,.15)}
+.mapa iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:rgba(255,250,245,.7);border:1px solid rgba(122,16,35,.12);border-radius:16px;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;font-weight:800;font-size:17px;padding:18px 0;display:flex;justify-content:space-between;gap:12px;color:var(--vinho-esc)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:24px;color:var(--vermelho);line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{padding:0 0 18px;color:var(--cinza)}
+
+/* rodapé */
+footer{background:var(--vinho-noite);color:#d9bcc2;text-align:center;padding:50px 0 100px}
+footer .script{font-size:56px;color:#fff;line-height:1}
+footer .frase{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--ouro-claro);margin:6px 0 16px}
+footer p{font-size:14px;margin-top:6px}
+footer .redes{display:flex;justify-content:center;gap:12px;margin:18px 0}
+footer .redes a{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;color:#fff}
+footer .redes svg{width:20px;height:20px}
+
+.flutua{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--zap);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25);animation:pulsa 2.2s infinite}
+.flutua svg{width:32px;height:32px;color:#fff}
+@keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+.rev{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rev.vis{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .topo nav{display:none}
+  .hero{grid-template-columns:1fr}
+  .hero-foto{min-height:420px;order:-1}
+  .hero-foto img{-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+  .hero-txt{padding:10px 30px 40px}
+  .sobre,.mat,.local{grid-template-columns:1fr}
+  .sobre-foto{max-width:420px;margin:0 auto}
+  .turmas,.benef{grid-template-columns:repeat(2,1fr)}
+  .eventos{grid-template-columns:1fr}
+  .galeria{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .galeria figure{aspect-ratio:3/4}
+  .galeria figure:nth-child(n){grid-row:auto;grid-column:auto}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .perfil{padding-top:26px}
+  .perfil-cab{column-gap:18px}
+  .avatar{width:100px;height:100px;padding:3px;grid-row:auto}
+  .avatar-in{border-width:3px}
+  .avatar-in .script{font-size:32px}
+  .avatar-in small{font-size:9px}
+  .avatar-in .borb{top:10px;left:10px;width:16px;height:16px}
+  .user{font-size:18px}
+  .stats{gap:16px}
+  .stats b{font-size:16px}
+  .stats div{font-size:13px}
+  .bio{grid-column:1/-1;margin-top:14px}
+  .hero{border-radius:24px}
+  .hero-txt{padding:4px 22px 32px}
+  .hero-foto{min-height:380px}
+  .turmas,.benef{grid-template-columns:1fr}
+  .marcos{grid-template-columns:repeat(3,1fr)}
+  .marcos b{font-size:24px}
+  .linha{grid-template-columns:1fr}
+  .linha .niv{clip-path:none;padding:6px}
+  .grade h3{font-size:30px}
+  .grade-in{padding:20px 14px}
+  .selo-25{right:-6px;width:104px;height:104px}
+  .selo-25 b{font-size:40px}
+  .abas{gap:24px}
+  .destaques .wrap{gap:14px}
+  .dest .bola{width:72px;height:72px}
+  .marca small{display:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .2C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 23.9l6.2-1.6c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></symbol>
+  <symbol id="i-borb" viewBox="0 0 24 24"><path fill="currentColor" d="M11.4 9.2C10.2 5.6 7.6 3 4.6 3 2.9 3 2 4.1 2.2 5.8c.3 2.3 1.6 4.7 4.4 5.4-2.3.8-3.6 2.6-3.1 4.6.5 2 2.6 3 4.6 2.1 1.6-.7 2.8-2.5 3.3-4.4zm1.2 0c1.2-3.6 3.8-6.2 6.8-6.2 1.7 0 2.6 1.1 2.4 2.8-.3 2.3-1.6 4.7-4.4 5.4 2.3.8 3.6 2.6 3.1 4.6-.5 2-2.6 3-4.6 2.1-1.6-.7-2.8-2.5-3.3-4.4zM12 8.2c.4 0 .6.5.6 1.2v8.4c0 .8-.3 1.4-.6 1.4s-.6-.6-.6-1.4V9.4c0-.7.2-1.2.6-1.2z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".15"/><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m7.5 12.5 3 3 6-6.5"/></symbol>
+  <symbol id="i-cor" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></symbol>
+  <symbol id="i-corpo" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 9c4 1.5 10 1.5 14 0M12 10v5l-3 7M12 15l3 7"/></symbol>
+  <symbol id="i-musica" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-grade" viewBox="0 0 24 24"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="m10 8 6 4-6 4z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a href="#inicio" class="marca"><svg class="borb"><use href="#i-borb"/></svg><span class="script">Farah</span><small>Dança do Ventre</small></a>
+    <nav>
+      <a href="#sobre">25 anos</a>
+      <a href="#turmas">Turmas</a>
+      <a href="#horarios">Horários</a>
+      <a href="#eventos">Espetáculos</a>
+      <a href="#local">Endereço</a>
+    </nav>
+    <a class="btn btn-zap js-zap" data-msg="Olá, Farah! Vim pelo site e quero garantir minha vaga nas aulas de Dança do Ventre 2027." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero dançar</a>
+  </div>
+</header>
+
+<!-- PERFIL -->
+<section class="perfil" id="inicio" style="padding-bottom:20px">
+  <div class="wrap">
+    <div class="perfil-cab">
+      <div class="avatar"><div class="avatar-in"><svg class="borb"><use href="#i-borb"/></svg><span class="script">Farah</span><small>Dança do Ventre</small></div></div>
+      <div>
+        <div class="user">farah.dancadoventre</div>
+        <div class="nome-perfil">Aulas de Dança do Ventre em Teresina-PI</div>
+        <div class="stats">
+          <div><b>+760</b>publicações</div>
+          <div><b>+9,7 mil</b>seguidores</div>
+          <div><b>25 anos</b>de história</div>
+        </div>
+      </div>
+      <div class="bio">
+        <div class="cat">Artista</div>
+        <p>🦋 Farah 🦋</p>
+        <p>Aulas em Turma &amp; Personal</p>
+        <p class="frase">Não é sobre dançar, é sobre se amar!</p>
+        <p>25 anos de história, por Laywilsa Farah.</p>
+        <p class="end">📍 Espaço Dança – Av. Rio Poti, 2211, Ed. Alfa Center, Sala 06, Fátima, Teresina-PI</p>
+        <div class="perfil-acoes">
+          <a class="btn btn-zap js-zap" data-msg="Olá, Farah! Vim pelo site e gostaria de informações sobre as aulas." href="#"><svg class="ic"><use href="#i-zap"/></svg> Falar no WhatsApp</a>
+          <a class="btn btn-borda" href="https://www.instagram.com/farah.dancadoventre/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg> @farah.dancadoventre</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="hero-txt">
+        <span class="selo-ano"><svg class="ic" style="width:16px;height:16px"><use href="#i-borb"/></svg> Matrículas 2027 a partir de 21/12</span>
+        <h1>Aulas de Dança do Ventre <em>para se amar</em></h1>
+        <p class="sub">Uma atividade física lúdica e prazerosa, para todos os níveis: do primeiro passo ao palco. Garanta sua vaga para 2027 com a Laywilsa Farah.</p>
+        <div class="acoes">
+          <a class="btn btn-ouro js-zap" data-msg="Olá, Farah! Quero garantir minha vaga para 2027. Pode me passar as informações?" href="#">Garantir minha vaga 2027</a>
+          <a class="btn btn-borda" href="#turmas">Conhecer as turmas</a>
+        </div>
+        <div class="contagem" id="contagem">
+          <span class="rot">Matrículas abrem em:</span>
+          <div class="cx"><b id="cd-d">00</b><span>dias</span></div>
+          <div class="cx"><b id="cd-h">00</b><span>horas</span></div>
+          <div class="cx"><b id="cd-m">00</b><span>min</span></div>
+          <div class="cx"><b id="cd-s">00</b><span>seg</span></div>
+        </div>
+      </div>
+      <div class="hero-foto"><img src="img/farah-veu.jpg" alt="Laywilsa Farah dançando com véu lilás"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTAQUES -->
+<nav class="destaques" aria-label="Destaques">
+  <div class="wrap">
+    <a class="dest" href="#eventos"><div class="bola"><div class="b-hafla">HAFLA</div></div>HAFLA | 25 anos</a>
+    <a class="dest" href="#horarios"><div class="bola"><div class="b-hora"><svg><use href="#i-relogio"/></svg></div></div>Horário/26</a>
+    <a class="dest" href="#turmas"><div class="bola"><div class="b-turma"><svg><use href="#i-borb"/></svg></div></div>Turmas</a>
+    <a class="dest" href="#local"><div class="bola"><div class="b-local"><svg><use href="#i-pin"/></svg></div></div>Endereço</a>
+  </div>
+  <div class="wrap abas">
+    <a href="#turmas" class="on"><svg><use href="#i-grade"/></svg> Aulas</a>
+    <a href="#eventos"><svg><use href="#i-play"/></svg> Espetáculos</a>
+    <a href="#matricula"><svg><use href="#i-tag"/></svg> Matrícula</a>
+  </div>
+</nav>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="wrap sobre">
+    <div class="sobre-foto rev">
+      <img src="img/farah-25-anos.jpg" alt="Laywilsa Farah comemorando 25 anos de Dança do Ventre">
+      <div class="selo-25"><b>25</b><span>anos de<br>dança</span></div>
+    </div>
+    <div class="sobre-txt rev">
+      <div class="script">Laywilsa Farah</div>
+      <h2>25 anos de história na Dança do Ventre</h2>
+      <p>São 25 anos dedicados à Dança do Ventre e a ensinar mulheres a se reconectarem com o próprio corpo. No Espaço Farah, cada aluna é uma "borboleta": chega no seu tempo, aprende com cuidado e descobre do que é capaz.</p>
+      <p>Em 2026 a celebração dos 25 anos ganhou palco com o HAFLA, ao som do cantor internacional Tony Mouzayek, e com o espetáculo das alunas "A Borboleta".</p>
+      <blockquote>"Não é sobre dançar, é sobre se amar."</blockquote>
+      <a class="btn btn-vinho js-zap" data-msg="Olá, Farah! Conheci sua história pelo site e quero começar a dançar." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero começar a dançar</a>
+      <div class="marcos">
+        <div><b>25</b><span>anos de dança</span></div>
+        <div><b>3</b><span>níveis de turma</span></div>
+        <div><b>18ª</b><span>Mostra Farah</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TURMAS -->
+<section class="turmas-bg" id="turmas">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="script">Em qual turma se encaixar?</div>
+      <h2>Aulas em Turma &amp; Personal</h2>
+      <div class="divisor"><svg><use href="#i-borb"/></svg></div>
+    </div>
+    <div class="turmas">
+      <article class="turma rev">
+        <span class="nivel">Nível 1</span>
+        <h3>Iniciante</h3>
+        <p>Para quem vai começar do zero ou ainda não tem domínio dos movimentos iniciais.</p>
+        <div class="dias"><div>Segunda <span>19h às 20h30</span></div><div>Quarta <span>17h às 18h30</span></div><div>Sábado <span>8h30 às 10h</span></div></div>
+        <a class="btn btn-zap js-zap" data-msg="Olá, Farah! Tenho interesse na turma Iniciante de Dança do Ventre." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Iniciante</a>
+      </article>
+      <article class="turma rev">
+        <span class="nivel">Nível 2</span>
+        <h3>Básico</h3>
+        <p>Para quem já passou pelo primeiro contato com a dança ou está estruturando os fundamentos dos movimentos.</p>
+        <div class="dias"><div>Quarta <span>19h às 20h30</span></div><div>Sábado <span>10h às 11h30</span></div></div>
+        <a class="btn btn-zap js-zap" data-msg="Olá, Farah! Tenho interesse na turma Básico de Dança do Ventre." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Básico</a>
+      </article>
+      <article class="turma rev">
+        <span class="nivel">Nível 3</span>
+        <h3>Intermediário</h3>
+        <p>Para quem já domina a base técnica e quer refinar postura, consciência corporal e expressividade.</p>
+        <div class="dias"><div>Sábado <span>11h30 às 13h</span></div></div>
+        <a class="btn btn-zap js-zap" data-msg="Olá, Farah! Tenho interesse na turma Intermediário de Dança do Ventre." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Intermediário</a>
+      </article>
+      <article class="turma personal rev">
+        <span class="nivel">Exclusivo</span>
+        <h3>Aula Personal</h3>
+        <p>Aulas individuais, no seu ritmo e com atenção total da professora. Ideal para quem quer evoluir mais rápido, se preparar para uma apresentação ou tem horários diferentes.</p>
+        <div class="dias" style="color:#fff"><div style="border-color:rgba(255,255,255,.2)">Horário <span style="color:var(--ouro-claro)">a combinar</span></div></div>
+        <a class="btn btn-ouro js-zap" data-msg="Olá, Farah! Tenho interesse em aulas Personal de Dança do Ventre." href="#">Quero aula Personal</a>
+      </article>
+    </div>
+
+    <div class="grade rev" id="horarios">
+      <div class="grade-in">
+        <h3>Grade de Aulas <small>2026</small></h3>
+        <div class="linha"><div class="niv">Iniciante</div><div class="hor"><div><b>Segunda</b><span>19h às 20h30</span></div><div><b>Quarta</b><span>17h às 18h30</span></div><div><b>Sábado</b><span>8h30 às 10h</span></div></div></div>
+        <div class="linha"><div class="niv">Básico</div><div class="hor"><div><b>Quarta</b><span>19h às 20h30</span></div><div><b>Sábado</b><span>10h às 11h30</span></div></div></div>
+        <div class="linha"><div class="niv">Intermediário</div><div class="hor"><div><b>Sábado</b><span>11h30 às 13h</span></div></div></div>
+        <p class="obs">Horários de 2026. Confirme a grade de 2027 pelo WhatsApp na hora da matrícula.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section>
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="script">muito além dos passos</div>
+      <h2>O que a dança faz por você</h2>
+    </div>
+    <div class="benef">
+      <div class="ben rev"><div class="ic-b"><svg><use href="#i-cor"/></svg></div><h3>Autoestima</h3><p>Você aprende a se olhar com carinho e a gostar do que vê no espelho.</p></div>
+      <div class="ben rev"><div class="ic-b"><svg><use href="#i-corpo"/></svg></div><h3>Consciência corporal</h3><p>Postura, equilíbrio e movimentos que o corpo não esquece.</p></div>
+      <div class="ben rev"><div class="ic-b"><svg><use href="#i-musica"/></svg></div><h3>Atividade lúdica</h3><p>Exercício prazeroso, com música árabe e boa companhia.</p></div>
+      <div class="ben rev"><div class="ic-b"><svg><use href="#i-estrela"/></svg></div><h3>Palco e espetáculos</h3><p>Oportunidade de se apresentar nos espetáculos e mostras da escola.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTOS -->
+<section class="eventos-bg" id="eventos">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="script">nossas borboletas no palco</div>
+      <h2>Espetáculos &amp; eventos</h2>
+      <p>Dançar no Espaço Farah também é viver o palco, a cultura árabe e grandes encontros.</p>
+    </div>
+    <div class="eventos">
+      <div class="evento rev">
+        <div class="data">15 de agosto de 2026</div>
+        <h3>HAFLA <span class="script">25 anos</span></h3>
+        <p>A celebração dos 25 anos de Dança do Ventre de Laywilsa Farah, com participação especial do cantor internacional Tony Mouzayek e apresentação das alunas.</p>
+        <span class="tag">Realizado</span>
+      </div>
+      <div class="evento rev">
+        <div class="data">11 de dezembro de 2026</div>
+        <h3>A <span class="script">Borboleta</span></h3>
+        <p>Espetáculo de final de ano das alunas Farah, uma história dançante da trajetória de Laywilsa Farah, no Auditório do Sebrae em Teresina.</p>
+        <span class="tag">Espetáculo das alunas</span>
+      </div>
+      <div class="evento dest-ev rev">
+        <div class="data">Junho de 2027</div>
+        <h3>Mostra Farah <span class="script">com Bruna Nassif</span></h3>
+        <p>Show especial, workshop e o Projeto Banat al-Dabkah, grupo de Dabke exclusivo para as bailarinas inscritas no workshop. Yalla!</p>
+        <a class="tag js-zap" data-msg="Olá, Farah! Quero saber mais sobre a Mostra Farah 2027 e o workshop com a Bruna Nassif." href="#">Quero participar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section>
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="script">um pouquinho do nosso mundo</div>
+      <h2>Galeria</h2>
+    </div>
+    <div class="galeria rev">
+      <figure><img src="img/farah-veu.jpg" alt="Farah dançando com véu"><figcaption>Leveza no véu</figcaption></figure>
+      <figure><img src="img/farah-retrato.jpg" alt="Retrato de Laywilsa Farah"><figcaption>Farah na pele</figcaption></figure>
+      <figure><img src="img/farah-lilas.jpg" alt="Farah com figurino lilás"><figcaption>Brilho e figurino</figcaption></figure>
+      <figure><img src="img/farah-25-anos.jpg" alt="Farah nos 25 anos de dança"><figcaption>25 anos de dança</figcaption></figure>
+    </div>
+    <div class="insta-cta"><a class="btn btn-borda" href="https://www.instagram.com/farah.dancadoventre/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg> Ver mais no Instagram</a></div>
+  </div>
+</section>
+
+<!-- MATRÍCULA -->
+<section class="turmas-bg" id="matricula">
+  <div class="wrap mat">
+    <div class="rev">
+      <h2>Venha dançar com a gente <span class="script">em 2027</span></h2>
+      <p>As matrículas de novas alunas para 2027 começam em <b>21 de dezembro</b>. As vagas são limitadas por turma para garantir o aprendizado e a evolução de cada aluna.</p>
+      <ul>
+        <li><svg><use href="#i-check"/></svg> Turmas Iniciante, Básico e Intermediário</li>
+        <li><svg><use href="#i-check"/></svg> Aulas Personal com horário flexível</li>
+        <li><svg><use href="#i-check"/></svg> Espetáculos e mostras durante o ano</li>
+        <li><svg><use href="#i-check"/></svg> No bairro de Fátima, em Teresina</li>
+      </ul>
+    </div>
+    <form class="form-box rev" id="form-mat">
+      <h3>Reserve sua vaga 2027</h3>
+      <small>Você será levada ao WhatsApp com a mensagem pronta.</small>
+      <label for="f-nome">Seu nome</label>
+      <input id="f-nome" required placeholder="Como você se chama?">
+      <label for="f-turma">Turma de interesse</label>
+      <select id="f-turma" required>
+        <option value="">Selecione…</option>
+        <option>Iniciante (nunca dancei)</option>
+        <option>Básico</option>
+        <option>Intermediário</option>
+        <option>Aula Personal</option>
+        <option>Ainda não sei, quero ajuda para escolher</option>
+      </select>
+      <label for="f-hora">Melhor período</label>
+      <select id="f-hora">
+        <option>Qualquer horário</option>
+        <option>Manhã (sábado)</option>
+        <option>Fim de tarde</option>
+        <option>Noite</option>
+      </select>
+      <button type="submit" class="btn btn-vinho"><svg class="ic"><use href="#i-zap"/></svg> Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section id="local">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="script">venha nos visitar</div>
+      <h2>Endereço &amp; contato</h2>
+    </div>
+    <div class="local rev">
+      <div class="local-info">
+        <h3>Espaço Farah – Espaço Dança</h3>
+        <div class="li"><div class="ic-b"><svg><use href="#i-pin"/></svg></div><div><b>Endereço</b><span>Av. Rio Poti, 2211 – Ed. Alfa Center, Sala 06<br>Fátima, Teresina-PI – 64049-410</span></div></div>
+        <div class="li"><div class="ic-b"><svg><use href="#i-zap"/></svg></div><div><b>WhatsApp</b><span>(86) 98163-0234</span></div></div>
+        <div class="li"><div class="ic-b"><svg><use href="#i-insta"/></svg></div><div><b>Instagram</b><span>@farah.dancadoventre</span></div></div>
+        <a class="btn btn-ouro" href="https://www.google.com/maps/search/?api=1&query=Av.+Rio+Poti+2211+Alfa+Center+F%C3%A1tima+Teresina+PI" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+      <div class="mapa"><iframe loading="lazy" title="Mapa do Espaço Farah" src="https://maps.google.com/maps?q=Av.%20Rio%20Poti%2C%202211%2C%20F%C3%A1tima%2C%20Teresina%20PI&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="turmas-bg">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="script">tira-dúvidas</div>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq rev">
+      <details><summary>Nunca dancei. Posso começar?</summary><p>Pode e deve! A turma Iniciante é feita para quem vai começar do zero. Você aprende os movimentos com calma, no seu ritmo.</p></details>
+      <details><summary>Quando abrem as matrículas para 2027?</summary><p>As matrículas de novas alunas para 2027 começam em 21 de dezembro. Já pode chamar no WhatsApp para garantir sua vaga.</p></details>
+      <details><summary>Preciso ter algum tipo de corpo ou idade?</summary><p>Não. A Dança do Ventre é para todas as mulheres. Não é sobre dançar, é sobre se amar!</p></details>
+      <details><summary>Como funcionam as aulas Personal?</summary><p>São aulas individuais com a professora, em horário combinado. Chame no WhatsApp para saber valores e disponibilidade.</p></details>
+      <details><summary>Preciso participar dos espetáculos?</summary><p>Não é obrigatório, mas é uma experiência incrível. Os espetáculos fazem muito bem para a autoconfiança e o aprendizado.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="script">Farah</div>
+    <div class="frase">Não é sobre dançar, é sobre se amar!</div>
+    <div class="redes">
+      <a href="https://www.instagram.com/farah.dancadoventre/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
+      <a href="#" class="js-zap" data-msg="Olá, Farah! Vim pelo site." aria-label="WhatsApp"><svg><use href="#i-zap"/></svg></a>
+    </div>
+    <p>Av. Rio Poti, 2211 – Ed. Alfa Center, Sala 06 – Fátima, Teresina-PI</p>
+    <p style="margin-top:14px;opacity:.6">© <span id="ano"></span> Farah Dança do Ventre • Laywilsa Farah</p>
+  </div>
+</footer>
+
+<a class="flutua js-zap" data-msg="Olá, Farah! Vim pelo site e quero informações sobre as aulas de Dança do Ventre." href="#" aria-label="Falar no WhatsApp"><svg><use href="#i-zap"/></svg></a>
+
+<script>
+const FONE='558681630234';
+const zap=m=>'https://wa.me/'+FONE+'?text='+encodeURIComponent(m);
+document.querySelectorAll('.js-zap').forEach(a=>{a.href=zap(a.dataset.msg);a.target='_blank';a.rel='noopener'});
+
+document.getElementById('form-mat').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('f-nome').value.trim();
+  const t=document.getElementById('f-turma').value;
+  const h=document.getElementById('f-hora').value;
+  window.open(zap(`Olá, Farah! Quero reservar minha vaga para 2027.\nNome: ${n}\nTurma: ${t}\nPeríodo: ${h}`),'_blank');
+});
+
+// contagem até a abertura das matrículas (21/12/2026, Teresina)
+const alvo=new Date('2026-12-21T00:00:00-03:00');
+const pad=n=>String(n).padStart(2,'0');
+function tick(){
+  const r=alvo-new Date();
+  const c=document.getElementById('contagem');
+  if(r<=0){c.innerHTML='<span class="rot" style="color:var(--ouro-claro);font-size:17px">✨ Matrículas 2027 abertas! Garanta sua vaga.</span>';return clearInterval(tm)}
+  document.getElementById('cd-d').textContent=pad(Math.floor(r/864e5));
+  document.getElementById('cd-h').textContent=pad(Math.floor(r/36e5)%24);
+  document.getElementById('cd-m').textContent=pad(Math.floor(r/6e4)%60);
+  document.getElementById('cd-s').textContent=pad(Math.floor(r/1e3)%60);
+}
+const tm=setInterval(tick,1000);tick();
+
+document.getElementById('ano').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
